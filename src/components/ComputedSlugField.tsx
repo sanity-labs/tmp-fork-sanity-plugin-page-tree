@@ -1,6 +1,7 @@
 import { Text } from '@sanity/ui';
 import { FC, useEffect } from 'react';
-import { PatchEvent, Reference, set, SlugValue, StringFieldProps, useFormCallbacks, useFormValue } from 'sanity';
+import { PatchEvent, Reference, set, SlugValue, StringFieldProps, useFormValue } from 'sanity';
+import { useFormCallbacks } from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy';
 
 import { usePageTreeItem } from '../hooks/usePageTreeItem';
 import { PageTreeConfig } from '../types';

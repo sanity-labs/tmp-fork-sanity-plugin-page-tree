@@ -1,6 +1,6 @@
 import { EditIcon, PublishIcon } from '@sanity/icons';
 import { Box, Flex, Text, Tooltip, TooltipProps, useTheme } from '@sanity/ui';
-import styled from 'styled-components';
+import { styled } from 'styled-components';
 
 export type PageTreeViewItemStatusProps = {
   isPublished: boolean;
