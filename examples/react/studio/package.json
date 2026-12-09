@@ -16,18 +16,19 @@
   ],
   "dependencies": {
     "@q42/sanity-plugin-page-tree": "file:.yalc/@q42/sanity-plugin-page-tree",
-    "@sanity/vision": "^4.20.3",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "sanity": "^4.20.3",
+    "@sanity/vision": "^7.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
     "sanity-plugin-page-tree": "file:.yalc/sanity-plugin-page-tree",
-    "styled-components": "6.3.12"
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
     "@sanity/eslint-config-studio": "^4.0.0",
-    "@types/react": "^18.2.74",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.3",
     "eslint": "8.56.0",
     "prettier": "^3.2.5",
-    "typescript": "^5.4.4"
+    "typescript": "^6.0.3"
   }
 }
