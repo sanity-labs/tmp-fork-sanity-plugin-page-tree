@@ -1,5 +1,5 @@
 import { defineConfig } from 'sanity';
-import { deskTool } from 'sanity/desk';
+import { structureTool } from 'sanity/structure';
 import { visionTool } from '@sanity/vision';
 import { schemaTypes } from './schemas';
 import { createPageTreeDocumentList } from '@q42/sanity-plugin-page-tree';
@@ -12,7 +12,7 @@ export default defineConfig({
   projectId: process.env.SANITY_STUDIO_PROJECT_ID as string,
   dataset: 'production',
   plugins: [
-    deskTool({
+    structureTool({
       structure: S =>
         S.list()
           .title('Website')

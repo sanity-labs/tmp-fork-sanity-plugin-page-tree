@@ -4,7 +4,7 @@
 
 import {visionTool} from '@sanity/vision'
 import {defineConfig} from 'sanity'
-import {deskTool} from 'sanity/desk'
+import {structureTool} from 'sanity/structure'
 
 // Go to https://www.sanity.io/docs/api-versioning to learn how API versioning works
 import { dataset, projectId} from './sanity/env'
@@ -19,7 +19,7 @@ export default defineConfig({
   dataset,
   // Add and edit the content schema in the './sanity/schema' folder
   plugins: [
-    deskTool({
+    structureTool({
       structure: S =>
         S.list()
           .title('Website')
